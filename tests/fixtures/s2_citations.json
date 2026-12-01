@@ -1,0 +1,8 @@
+{"offset": 0, "data": [
+ {"citingPaper": {"paperId": "abc", "externalIds": {"DOI": "10.1101/2026.11.20.000001"},
+   "title": "Spatial genotyping of germline variants across Visium sections", "venue": "bioRxiv", "year": 2026,
+   "authors": [{"authorId": "1", "name": "Ana Lopez"}, {"authorId": "2", "name": "Wei Zhang"}],
+   "abstract": "We genotype germline SNV and somatic mutation alleles in Visium spatial transcriptomics using matched WGS."}},
+ {"citingPaper": {"paperId": "old", "externalIds": {"DOI": "10.1186/old.2024"}, "title": "An older citing paper",
+   "venue": "Genome Biology", "year": 2024, "authors": [{"name": "Old Author"}], "abstract": "Visium."}}
+]}

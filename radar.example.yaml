@@ -1,0 +1,8 @@
+# Copy to radar.yaml (not committed) and adjust.
+vault: 'D:\#University\#MS-SystemsBio\Master_Thesis\repos\knowledge-base'
+db: radar.db                 # relative to this file; not committed
+contact_email: ""            # your e-mail: sent to Crossref and in the User-Agent (polite API use)
+# s2_api_key: ""             # optional Semantic Scholar key (or env S2_API_KEY); faster, fewer 429s
+first_run_days: 7            # first fetch looks back this many days
+citation_backfill_days: 30   # citing papers older than this are stored but never shown
+s2_max_pages: 10             # up to 1000 citations read per method per run
